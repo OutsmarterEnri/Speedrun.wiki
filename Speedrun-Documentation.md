@@ -1,1 +1,0 @@
-Hi, here you can find all the infos you need about Speedrun!
